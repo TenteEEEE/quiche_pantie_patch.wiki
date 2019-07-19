@@ -1,3 +1,4 @@
 * [[Home]]
-* [[Full log]]
-* [[Patcherクラス]]
+* For Developers
+  * [[Patcher Class]]
+* [[Full Log]]

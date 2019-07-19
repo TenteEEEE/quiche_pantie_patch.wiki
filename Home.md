@@ -13,7 +13,7 @@
 URL: https://twitter.com/siro_choco0621/status/1131587508238659585
 
 ### プログラム起動の確認
-1. **パンツパッチのフォルダ直下(somewhere\quiche_pantie_patch`)でコンソールを起動する** [参考URL](https://www.lifehacker.jp/2013/03/130320windows_cmd.html)
+1. **パンツパッチのフォルダ直下(somewhere\quiche_pantie_patch)でコンソールを起動する** [参考URL](https://www.lifehacker.jp/2013/03/130320windows_cmd.html)
 1. `python patch.py` でプログラムを起動する
 1. なにか動いてアバター一覧が表示されればOKです。
 

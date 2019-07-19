@@ -1,3 +1,4 @@
+2019/07/19: Modified all of the things.  
 2019/07/14: Support [Tanu](https://udonfactory.booth.pm/items/1414433).  
 2019/07/12: find_similar_pantie.py find it. e.g. `python find_similar_pantie.py 1` it finds panties like 0001.png. 
 2019/06/27: Support [Lua for Quest](https://ficsnade.booth.pm/items/1414368).  

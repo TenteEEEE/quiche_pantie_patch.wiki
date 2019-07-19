@@ -1,5 +1,5 @@
 * [[Home]]
-* For Developers
+* For Users
   * [[Usage]]
 * For Developers
   * [[How it works]]

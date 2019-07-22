@@ -1,6 +1,8 @@
 * [[Home]]
 * For Users
+  * [[Installation/インストール]]
   * [[Usage/使い方]]
+  * [[Tips/小技]]
 * For Developers
   * [[How it works]]
   * [[Patcher Class]]

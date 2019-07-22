@@ -1,7 +1,7 @@
 2019/07/21: Support [Ramne](https://komado.booth.pm/items/1411609).  
 2019/07/19: Modified all of the things.  
 2019/07/14: Support [Tanu](https://udonfactory.booth.pm/items/1414433).  
-2019/07/12: find_similar_pantie.py find it. e.g. `python find_similar_pantie.py 1` it finds panties like 0001.png. 
+2019/07/12: find_similar_pantie.py find it. e.g. `python find_similar_pantie.py 1` it finds panties like 0001.png.  
 2019/06/27: Support [Lua for Quest](https://ficsnade.booth.pm/items/1414368).  
 2019/06/18: Support bra conversion for Quiche and Linz body.  
 2019/06/12: I published [the auto install batch file](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67).  

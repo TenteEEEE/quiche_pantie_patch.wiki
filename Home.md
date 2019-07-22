@@ -5,12 +5,8 @@
 キッシュちゃんのUVに合わせてパンツを描けば、他のアバター向けに自動変換後、テクスチャに貼り付けます。  
 現在対応アバターは、[キッシュ](https://mutachannel.booth.pm/items/954376)ちゃん(素体はブラジャーも対応)、[キッシュ・ライト](https://mutachannel.booth.pm/items/1379653)ちゃん、[シャーロ](https://tomori-hikage.booth.pm/items/987296)ちゃん、[吸血鬼アンナ](https://wakonoatorie.booth.pm/items/1067958)ちゃん([ライト](https://wakonoatorie.booth.pm/items/1405336))、[ミルク](https://komado.booth.pm/items/1209496)ちゃん、[リンツ](https://mutachannel.booth.pm/items/1255264)ちゃん(素体はブラジャーも対応)、[ルア](https://ficsnade.booth.pm/items/1255054)ちゃん([クエスト](https://ficsnade.booth.pm/items/1414368))、[右近](http://seiga.nicovideo.jp/seiga/im8378009)ちゃん、[ミーシェ](https://ponderogen.booth.pm/items/1256087)ちゃん、[ファジー](https://nagatorokoyori.booth.pm/items/1255283)ちゃん、 [たぬ](https://udonfactory.booth.pm/items/1414433)ちゃん、[ラムネ](https://komado.booth.pm/items/1411609)ちゃんです。
 
-## 導入
-2019/06/12以降は[自動インストールバッチファイル](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67)を実行するのが一番簡単です。  
-導入後はパンツパッチのフォルダでコマンドプロンプトを開き、`git pull`でいい感じにしてくれます。
-
-手動で導入する場合は、[siro_choco0621](https://twitter.com/siro_choco0621)さんが導入についての[メモ](https://twitter.com/siro_choco0621/status/1131587508238659585)をまとめてくださいましたので、こちらを参考に！  
-URL: https://twitter.com/siro_choco0621/status/1131587508238659585
+## インストール
+[[Installation/インストール]]に詳述
 
 ### プログラム起動の確認
 1. **パンツパッチのフォルダ直下(somewhere\quiche_pantie_patch)でコンソールを起動する** [参考URL](https://www.lifehacker.jp/2013/03/130320windows_cmd.html)
@@ -21,96 +17,8 @@ URL: https://twitter.com/siro_choco0621/status/1131587508238659585
 **必ずパンツパッチのフォルダでコンソールを起動してください。**  
 
 ## 使い方
-基本的にどのアバターであっても`python patch.py`としてパッチャーを起動するだけですが、主に2つの使い方を想定しています。
-
-1. それぞれのアバターにパンツをパッチする (対話形式でのパッチ)
-1. よく使うアバターに同様の設定でパンツをパッチし続ける (jsonセットアップでのパッチ)
-
-### 1. 対話形式の使い方
-1. bodyフォルダにアバターのテクスチャを置く (できればもともと配置されている名前に合わせたほうが楽)
-1. **パンツパッチのフォルダでコンソールを起動する** [参考URL](https://www.lifehacker.jp/2013/03/130320windows_cmd.html)
-1. `python patch.py` でプログラムを起動する
-1. アバター一覧が表示されるので番号を入力してEnter
-1. 適宜オプションについて聞かれるのでy/nで答える(Enterを打てばデフォルトの動作になる)
-1. patched.png がパンツパッチされたものです
-
-使い方がわからないときは`python patch.py -h`で説明が出力されます。  
-
-#### オプション
-* -m: モデル名を指定する。  
-例: `python patch.py -m quiche`
-* -a: すべてのパンツをパッチする。 パッチされたものはconvertedフォルダのモデル名のフォルダに作成されます。  
-例: `python patch.py -m quiche -a`
-* -f: -aは上書きをしません。 上書きするときはこちらも指定してください。  
-例: `python patch.py -m quiche -a -f`
-* -i: bodyテクスチャのファイル名を指定。  
-例: `python patch.py -m quiche -i ./body/body.png`
-* -o: 出力されるテクスチャのファイル名を指定。  
-例: `python patch.py -m quiche -o patched.png`
-* -d: -a時に出力されるディレクトリを指定。  
-例: `python patch.py -m quiche -d linz`
-* -p: パンツを指定。指定しなければ最新のものが適用される。 -a時は開始番号にもなる。  
-例: `python patch.py -m quiche -p 101`
-* -r: ランダムにパンツを選ぶ。  
-例: `python patch.py -m quiche -r`
-* -t: 透過PNGで作成。 配布するときに便利なオプションで、私以外に需要はおそらくない。  
-例: `python patch.py -m quiche -t`
-* -j: [favorite.json](favorite.json)の設定を読み込んでパッチする。 このとき他の引数は全て無効化されます。  
-例: `python patch.py -j`
-
-### 2. jsonによる設定の自動読み込みでの使い方
-jsonによる設定読み込みに対応しました。対話形式がだるい/毎日最新のパンツをパッチするつもりの人には便利かも。  
-json読み込みによるパッチは `python patch.py -j` です。
-
-jsonは開発者にはよく使われている形式のファイルですが、基本的に以下のようなただのテキストファイルです。  
-お気に入りのエディタで開いて設定してください。項目はなんとなく分かると思います。
-こちらのサンプルはリンツちゃん素体用の設定例です。  
-`git pull`で最新のパンツを取り込んだ後、この設定で`python patch.py -j`すれば、勝手に最新のパンツだけ変換されます。  
-``` json
-{
-  "":"-----Common Setup-----",
-  "model":"quiche_nbody",
-  "input":"./body/body_linz.png",
-  "output":"patched.png",
-  
-  "":"I guess normally true is comfortable for you. When you set false, it patches a single pantie",
-  "all":true,
-  
-  "":"When you set all, you can define the directory name. default will be a model name",
-  "":"It may useful when you make Linz texture using quiche model",
-  "directory":"default",
-
-  "":"Pantie number. 0 means the latest one. It may comfort for you.",
-  "pantie":0,
-
-  "":"When you want to update all the converted texture, set true",
-  "force":false,
-
-  "":"When you want to make transparent textures, set true",
-  "transparent": false,
-
-  "":"When you want to choose a pantie randomly, set true",
-  "random": false,
-
-  "":"-----Setup for Quiche and Linz bra-----",
-  "with_bra":true,
-  "is_lace":false,
-  "dis_ribbon":false,
-  "dis_shading":false,
-  "dis_decoration":false,
-  "dis_texturing":false,
-
-  "":"-----Setup for immoral sign-----",
-  "add_sign":false,
-  "fsign":"./material/anna_sign.png",
-
-  "":"-----Setup for stitch correction for Shaclo-----",
-  "stitch_correction":false,
-  
-  "":"-----Setup for frill correction for Fuzzy-----",
-  "is_frill":false
-}
-```
+[[Usage/使い方]]に詳述  
+[[Tips/小技]]も役に立つ情報があると思います  
 
 ## 変換サンプル
 |||

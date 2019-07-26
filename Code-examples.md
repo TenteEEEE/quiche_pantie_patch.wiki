@@ -15,7 +15,7 @@ except:
 self.options is the dictionaly argument.  
 In interactive mode case, there is no dictionary argument, so it causes an error and handles by ask method in the [[Patcher Class]].  
 
-After handling the flag, we must load and reshape the sign like panties.  
+After handling the flag, we load and reshape the sign like panties.  
 ``` python
 if self.add_sign:
     try:
@@ -31,7 +31,7 @@ if self.add_sign:
 The dictionary argument "fsign" which means the file name of the sign comes from the [favorite.json](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/favorite.json) too.  
 I normally name the reshaped sign texture as self.sign.
 
-Finally, we must define a new patch method.
+Finally, we define a new patch method.
 ``` python
 def patch(self, image, transparent=False):
     image = self.convert(image)
@@ -47,4 +47,4 @@ def patch(self, image, transparent=False):
 ```
 Normally it follows the original patcher class.  
 The differences are just 2 lines which are mentioned above.  
-The paste method is also defined in the patcher class [[Patcher Class]].
+The paste method is defined in the patcher class [[Patcher Class]].

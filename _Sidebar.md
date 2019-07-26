@@ -6,4 +6,5 @@
 * For Developers
   * [[How it works]]
   * [[Patcher Class]]
+  * [[Code examples]]
 * [[Full Log]]

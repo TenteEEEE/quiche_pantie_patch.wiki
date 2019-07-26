@@ -4,8 +4,9 @@ See [Ramne's commit](https://github.com/TenteEEEE/quiche_pantie_patch/commit/7df
 ## What did I do
 Dictionary type arguments come from [favorite.json](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/favorite.json).  
 There is a common argument "**add_sign**" to enable the patch.  
-In the init section, we must handle the argument like this:
+In the init section, we must handle the argument and the sign position like this:
 ``` python
+self.sign_position = [844, 666]
 try:
     self.add_sign = self.options['add_sign']
 except:
@@ -46,4 +47,4 @@ def patch(self, image, transparent=False):
 ```
 Normally it follows the original patcher class.  
 The differences are just 2 lines which are mentioned above.  
-The past method is also defined in the patcher class [[Patcher Class]].
+The paste method is also defined in the patcher class [[Patcher Class]].

@@ -2,7 +2,7 @@
 See [Ramne's commit](https://github.com/TenteEEEE/quiche_pantie_patch/commit/7df7a26f2b69949a45691da00c2d904792446511).  
 
 ## What did I do
-Dictionary type arguments come from favorite.json.  
+Dictionary type arguments come from [favorite.json](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/favorite.json).  
 There is a common argument "**add_sign**" to enable the patch.  
 In the init section, we must handle the argument like this:
 ``` python
@@ -27,7 +27,7 @@ if self.add_sign:
     self.sign.paste(sign, (sign.size[0] + int(margin/2), 0))
     self.sign.paste(left, (0, 0))
 ```
-The dictionary argument "fsign" which means the file name of the sign comes from the favorite.json too.  
+The dictionary argument "fsign" which means the file name of the sign comes from the [favorite.json](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/favorite.json) too.  
 I normally name the reshaped sign texture as self.sign.
 
 Finally, we must define a new patch method.

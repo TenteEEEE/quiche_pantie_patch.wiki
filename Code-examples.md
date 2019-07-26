@@ -1,7 +1,7 @@
 # Extension for immoral sign patch
 See [Ramne's commit](https://github.com/TenteEEEE/quiche_pantie_patch/commit/7df7a26f2b69949a45691da00c2d904792446511).  
 
-## What did I do
+## Details
 Dictionary type arguments come from [favorite.json](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/favorite.json).  
 There is a common argument "**add_sign**" to enable the patch.  
 In the init section, we must handle the argument and the sign position like this:

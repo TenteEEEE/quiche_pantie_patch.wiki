@@ -5,16 +5,9 @@
 キッシュちゃんのUVに合わせてパンツを描けば、他のアバター向けに自動変換後、テクスチャに貼り付けます。  
 現在対応アバターは、[キッシュ](https://mutachannel.booth.pm/items/954376)ちゃん(素体はブラジャーも対応)、[キッシュ・ライト](https://mutachannel.booth.pm/items/1379653)ちゃん、[シャーロ](https://tomori-hikage.booth.pm/items/987296)ちゃん、[吸血鬼アンナ](https://wakonoatorie.booth.pm/items/1067958)ちゃん([ライト](https://wakonoatorie.booth.pm/items/1405336))、[ミルク](https://komado.booth.pm/items/1209496)ちゃん、[リンツ](https://mutachannel.booth.pm/items/1255264)ちゃん(素体はブラジャーも対応)、[ルア](https://ficsnade.booth.pm/items/1255054)ちゃん([クエスト](https://ficsnade.booth.pm/items/1414368))、[右近](http://seiga.nicovideo.jp/seiga/im8378009)ちゃん、[ミーシェ](https://ponderogen.booth.pm/items/1256087)ちゃん、[ファジー](https://nagatorokoyori.booth.pm/items/1255283)ちゃん、 [たぬ](https://udonfactory.booth.pm/items/1414433)ちゃん、[ラムネ](https://komado.booth.pm/items/1411609)ちゃんです。
 
-## インストール
-[[Installation/インストール]]に詳述
-
-### プログラム起動の確認
-1. **パンツパッチのフォルダ直下(somewhere\quiche_pantie_patch)でコンソールを起動する** [参考URL](https://www.lifehacker.jp/2013/03/130320windows_cmd.html)
-1. `python patch.py` でプログラムを起動する
-1. なにか動いてアバター一覧が表示されればOKです。
-
-パンツパッチに限らず多くのプログラムはプログラムフォルダ直下で動くようになっています。  
-**必ずパンツパッチのフォルダでコンソールを起動してください。**  
+## インストールと動作確認
+[[Installation/インストール]]にまとめました。  
+うまくいかなければ[@tenteeeee_vrc](https://twitter.com/tenteeeee_vrc)までご相談ください。
 
 ## 使い方
 [[Usage/使い方]]に詳述  

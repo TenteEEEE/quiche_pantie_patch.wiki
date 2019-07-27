@@ -57,7 +57,7 @@ Copyright (c) 2019 TenteEEEE
 # Quiche Pantie Patch
 Treasure every pantie encounter as it may not come again.
 
-The purpose of the repository is by applying various panties to various 3D models.  
+The purpose of the repository is to apply various panties to various 3D models.  
 
 ## Installation
 Please check it out [the automatic install batch](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67).  

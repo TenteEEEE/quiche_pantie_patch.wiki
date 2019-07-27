@@ -3,7 +3,7 @@
 導入後はパンツパッチのフォルダでコマンドプロンプトを開き、`git pull`でいい感じにしてくれます。
 
 ## 詳細なインストールの説明
-1. [自動インストールバッチファイル](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67)をダウンロードあるいは内容をコピーしてinstall.batを得る  
+1. [自動インストールバッチファイル](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67)を[ダウンロード](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67/archive/d6ef233ed79489c1870081c2f8cfa0d5262f8b73.zip)あるいは内容をコピーしてメモ帳に貼り付けて保存し、install.batを得る  
 1. ファイルを右クリックして**管理者として実行**を選択して、cmdのウィンドウがなくなるまで待つ  
 ![1](https://user-images.githubusercontent.com/9051681/61979397-ba42ce00-afc1-11e9-9de8-1a78ba82daec.png)
 1. ユーザのドキュメントフォルダの下にquiche_pantie_patchというフォルダがあるのを確認する  

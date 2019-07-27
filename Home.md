@@ -57,7 +57,7 @@ Copyright (c) 2019 TenteEEEE
 # Quiche Pantie Patch
 Treasure every pantie encounter as it may not come again.
 
-The puropse of the repository is applying various panties to various 3D models.  
+The purpose of the repository is by applying various panties to various 3D models.  
 
 ## Installation
 Please check it out [the automatic install batch](https://gist.github.com/TenteEEEE/1ef33308bd841e3c5f1c8a1a8ab95d67).  
@@ -67,11 +67,11 @@ You just run the batch file with administrator permission.
 1. Put your body texture in the body folder
 1. **Start a console in the pantie patch folder**
 1. Run the command `python patch.py`
-1. It ask about avatar, so type a number
+1. It asks about avatars, so type a number
 1. Some avatars have a special option. Please answer the question when you see it.
 1. patched.png is the patched texture. Enjoy!
 
-When you want to know the help, plese run `python patch.py -h`
+When you want to know the help, please run `python patch.py -h`
 
 #### Options
 * -m: Name of the model (e.g. `python patch.py -m quiche`)

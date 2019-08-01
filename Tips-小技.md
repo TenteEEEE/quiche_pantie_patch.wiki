@@ -53,13 +53,13 @@
 }
 ```
 
-# 最新のパンツを脳死でパッチしてUnityでテクスチャを自動更新したい
+# 最新のパンツを脳死でパッチしてUnityのテクスチャを自動更新したい
 誰得なんだこの設定  
 Unityのマテリアルでまずテクスチャを設定します。  
 ここでは例としてキッシュちゃんの素体にパッチするとして、テクスチャのマテリアルにquiche_nbody.pngというファイルを設定したとします。  
 あとはoutputにそのテクスチャまでのフルパスを書くだけです。  
 自分の場合だとこんな感じです。  
-あとは[pull_patch.py](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/pull_patch.bat)をダブルクリック。  
+あとは[pull_patch.bat](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/pull_patch.bat)をダブルクリック。  
 
 ``` json
 {

@@ -69,7 +69,7 @@ Unityのマテリアルでまずテクスチャを設定します。
   "output":"C:/Users/TenteEEEE/Documents/Unity/project/Quieche/Assets/Quiche/quiche_nbody.png",
   
   "":"I guess normally true is comfortable for you. When you set false, it patches a single pantie",
-  "all":fase,
+  "all":false,
   
   "":"When you set all, you can define the directory name. default will be a model name",
   "":"It may useful when you make Linz texture using quiche model",

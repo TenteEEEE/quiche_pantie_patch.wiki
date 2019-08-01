@@ -40,5 +40,15 @@
   "dis_shading":false,
   "dis_decoration":false,
   "dis_texturing":false,
+
+  "":"-----Setup for immoral sign-----",
+  "add_sign":false,
+  "fsign":"./material/anna_sign.png",
+
+  "":"-----Setup for stitch correction for Shaclo-----",
+  "stitch_correction":false,
+  
+  "":"-----Setup for frill correction for Fuzzy-----",
+  "is_frill":false
 }
 ```

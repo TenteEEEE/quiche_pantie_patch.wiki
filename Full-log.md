@@ -1,3 +1,4 @@
+2019/08/05: Support REST API.  
 2019/07/21: Support [Ramne](https://komado.booth.pm/items/1411609).  
 2019/07/19: Modified all of the things.  
 2019/07/14: Support [Tanu](https://udonfactory.booth.pm/items/1414433).  

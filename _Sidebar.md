@@ -7,4 +7,5 @@
   * [[How it works]]
   * [[Patcher Class]]
   * [[Code examples]]
+  * [[REST API]]
 * [[Full Log]]

@@ -10,7 +10,7 @@ You also can check the similar pantie from https://pantie-patch.herokuapp.com/ap
 # Query
 You can check the options for each model (e.g. Anna http://pantie-patch.herokuapp.com/api/convert/anna/)  
 There is a "options" field, and you can modify them by a query in the url.  
-When you want to put an immoral sign, http://pantie-patch.herokuapp.com/api/convert/anna/0101.png?add_sign=true 
+When you want to put an immoral sign, http://pantie-patch.herokuapp.com/api/convert/anna/0101.png?add_sign=true  
 For multiple queries, you can use "&". http://pantie-patch.herokuapp.com/api/convert/quiche_nbody/0101.png?with_bra=true&is_lace=true  
 
 # Example

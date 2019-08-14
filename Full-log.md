@@ -1,4 +1,4 @@
-2019/08/11: Support [VRoid](https://vroid.com/).  
+2019/08/13: Support [VRoid](https://vroid.com/).  
 2019/08/11: Support [Yuko](https://armadillon.booth.pm/items/1484117).  
 2019/08/05: Support REST API.  
 2019/07/21: Support [Ramne](https://komado.booth.pm/items/1411609).  

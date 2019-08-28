@@ -8,4 +8,5 @@
   * [[Patcher Class]]
   * [[Code examples]]
   * [[REST API]]
+  * [[Docker container]]
 * [[Full Log]]

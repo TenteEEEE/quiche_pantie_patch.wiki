@@ -40,6 +40,10 @@
 未対応のアバターがあれば、テストユーザーになる覚悟とともにボディのテクスチャ(できればUVマップのあるもの)を[@tenteeeee_vrc](https://twitter.com/tenteeeee_vrc)まで送っていただければ何とかなるかも。  
 対応アバターのスクリプトを書いてみたい人はコードや[Wiki](https://github.com/TenteEEEE/quiche_pantie_patch/wiki)のFor Developersを読むと分かりやすいかも。
 
+## ロゴ
+こちらを使ってください。色を乗せたい方は比較(明)で入れてください。
+![logo](https://user-images.githubusercontent.com/9051681/65731188-b8b18700-e092-11e9-9e6d-4e123fee0c8f.png)
+
 ## スペシャルサンクス
 [Booth:キッシュちゃん](https://mutachannel.booth.pm/items/954376)  
 右近ちゃんパンツコンバータの作者:[thakyuu](https://github.com/thakyuu)さん  

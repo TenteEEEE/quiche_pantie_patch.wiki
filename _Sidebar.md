@@ -9,4 +9,5 @@
   * [[Code examples]]
   * [[REST API]]
   * [[Docker container]]
+  * [[Auto-Deploy]]
 * [[Full Log]]

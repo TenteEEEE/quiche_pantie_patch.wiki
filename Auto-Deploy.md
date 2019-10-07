@@ -1,7 +1,7 @@
 Here I show a way for deploying the pantie patch server on your server.
 
 See and install [github_webhook](https://github.com/bloomberg/python-github-webhook).  
-\<Your directory\>deploy.py
+\<Your directory\>ppds.py
 ``` python
 from github_webhook import Webhook
 from flask import Flask
@@ -42,6 +42,10 @@ services:
     hostname: pantie_patch
     ports:
       - "9999:5000"
+    volumes:
+      - /media/pantie-patch/converted:/quiche_pantie_patch/converted:cached
+      - /media/pantie-patch/logs:/quiche_pantie_patch/logs:cached
+    command: bash -c "git pull ; python3 update_all.py & gunicorn --bind 0.0.0.0:5000 restapi:app"
 ```
 
 /etc/systemd/system/ppds.service
@@ -51,7 +55,7 @@ Description = Pantie Patch Deploy Server
 
 [Service]
 WorkingDirectory = <Your directory>
-ExecStart = <your gunicorn> -b 0.0.0.0:<specified port> deploy:app --chdir <Your directory>
+ExecStart = <your gunicorn> -b 0.0.0.0:<specified port> ppds:app --chdir <Your directory>
 ExecStop = /bin/kill -s TERM $MAINPID
 Type = simple
 Restart = always
@@ -59,3 +63,5 @@ Restart = always
 [Install]
 WantedBy=multi-user.target
 ```
+sudo systemctl daemon-reload 
+sudo systemctl enable ppds.service

@@ -1,5 +1,6 @@
 当リポジトリのライセンスについて詳細に記載します。  
-当リポジトリのプログラム、画像、そして変換済みテクスチャのそれぞれに異なるライセンスがあります。
+当リポジトリのプログラム、画像、変換済みテクスチャ、そしてアイコン、それぞれに異なるライセンスがあります。  
+不明な点があれば[TenteEEEE](https://twitter.com/tenteeeee_vrc)までお問い合わせください！
 
 ## プログラムのライセンス
 当リポジトリのプログラムはすべて[MITライセンス](https://ja.wikipedia.org/wiki/MIT_License)に従います。  
@@ -34,7 +35,7 @@ Boothのライセンスでは、『改変は自由だがその有無に関わら
 つまり、YouTubeのような収益化可能な放送にてぱんつパッチ済みテクスチャを使用したモデルが映っていても、収益化に問題はなく、著作権者の表示も不要ということです。  
 ただし、テクスチャを利用しているモデル側のライセンスがそれを禁止している場合はその限りではありません。
 
-# パンツパッチアイコンのライセンス
+## パンツパッチアイコンのライセンス
 Materialフォルダ内の[logo_128.png](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/material/logo_128.png?raw=true)、[logo_256.png](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/material/logo_256.png?raw=true)、[logo_512.png](https://github.com/TenteEEEE/quiche_pantie_patch/blob/master/material/logo_512.png?raw=true) は例外的に上記のCC BY-NC-SA4.0 またはBoothのものでライセンスされません。  
 こちらは自由な利用のためCC0ライセンス(あらゆる権利を放棄)とします。  
 Boothの販売ページや何らかの宣伝、何にでも自由に使ってください。  

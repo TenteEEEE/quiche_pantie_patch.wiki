@@ -1,6 +1,6 @@
 
 # キッシュちゃんパンツパッチ
-![logo](./material/logo_256.png)  
+![logo](https://github.com/TenteEEEE/quiche_pantie_patch/raw/master/material/logo_256.png)  
 パンツは一期一会   
 
 当リポジトリはキッシュちゃんに限らず、**様々な3Dアバターにパンツを着せることだけが目的のプログラムです。**  

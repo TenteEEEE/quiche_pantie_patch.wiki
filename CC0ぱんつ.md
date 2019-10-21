@@ -6,7 +6,7 @@
   </a>
 </p>
 
-[Creative Commons 0](https://creativecommons.jp/sciencecommons/aboutcc0/)(あらゆる権利を放棄)でライセンシングされたぱんつモデルおよびUVです。  
+[Creative Commons 0](https://creativecommons.jp/sciencecommons/aboutcc0/)(あらゆる権利を放棄)ライセンスが付与されたぱんつモデルおよびUVです。  
 以下からダウンロードできます。  
 ### [cc0_pantie.fbx](https://www.dropbox.com/s/pvsy5u3wjeykxl0/cc0_pantie.fbx?dl=1)
 

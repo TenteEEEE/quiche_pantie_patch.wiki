@@ -14,8 +14,14 @@
 ![cc0_pantie_uv](https://user-images.githubusercontent.com/9051681/67224422-24bbac80-f3ff-11e9-9cc2-7d02659f8f32.png)
 
 ## 変換モデル
-cc0という変換モデルがあり、位置調整とぱんつの左右どちらかを出力するといったことは容易に実現できます。  
+cc0という変換モデルがあり、位置調整とぱんつの左右のどちらか半分を出力、4K解像度でパッチなどを容易に実現できます。  
 ご相談は[@tenteeeee_vrc](https://twitter.com/tenteeeee_vrc)まで！
 
+## 利用したモデルを販売したい
+CC0ライセンスにより、あらゆる制約をうけません。  
+しかし、利用状況の把握のため、[@tenteeeee_vrc](https://twitter.com/tenteeeee_vrc)まで一言連絡いただけますと幸いです。  
+こちらの[ロゴ](https://github.com/TenteEEEE/quiche_pantie_patch/raw/master/material/logo_256.png)もCC0ライセンスなので自由に利用してください。  
+![logo](https://github.com/TenteEEEE/quiche_pantie_patch/raw/master/material/logo_256.png)  
+
 ## Special thanks
-CC0ぱんつのモデラーである[socho](https://twitter.com/socho_v)さんと[noran](https://twitter.com/noran256)さん
+CC0ぱんつのモデラーである[socho](https://twitter.com/socho_v)さんと[noran](https://twitter.com/noran256)さん改めて御礼申し上げます。

@@ -1,11 +1,11 @@
 # Patcher class
 各アバターはこのPatcherクラスを継承、各メソッドをオーバーライドすることで作成します。  
-基本的にはname、body、pantie_position、そしてconvertメソッドの編集で十分のはずです。  
+基本的にはname(REST APIでの表示名で使用されるのでアバター名を日本語で入れてください)、body、pantie_position、そしてconvertメソッドの編集で十分のはずです。  
 何かアバター固有のオプションが有る場合は、optionsに**kwargsがpatch.py(実際にはfavorite.json)から来るので、それに合わせた初期化やメソッドを定義してください。
 
 Each avatar converter is based on the patcher class.  
 When you want to make a new avatar, please inherit this class.  
-Normally you just over-write name, body, pantie_position, and convert method.  
+Normally you just override name, body, pantie_position, and convert method.  
 If there is a special option, **kwargs come from pantie.py(favorite.json) and put to options.  
 So you just write a method along with the options.
 

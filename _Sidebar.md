@@ -4,7 +4,7 @@
   * [[Usage/使い方]]
   * [[Tips/小技]]
   * [[対応モデル拡充のガイドライン]]
-  * [[CC0ぱんつUV]]
+  * [[CC0ぱんつ]]
   * [[License/ライセンス]]
 * For Developers
   * [[How it works]]

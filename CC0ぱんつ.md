@@ -11,6 +11,7 @@
 ### [cc0_pantie.fbx](https://www.dropbox.com/s/pvsy5u3wjeykxl0/cc0_pantie.fbx?dl=1)
 
 ## UV
+すでにメッシュがある場合も、以下のUV形状に合わせるとばっちりです。
 ![cc0_pantie_uv](https://user-images.githubusercontent.com/9051681/67224422-24bbac80-f3ff-11e9-9cc2-7d02659f8f32.png)
 
 ## 変換モデル

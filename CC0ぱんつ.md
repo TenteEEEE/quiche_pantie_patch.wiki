@@ -25,4 +25,4 @@ CC0ライセンスにより、あらゆる制約をうけません。
 ![logo](https://github.com/TenteEEEE/quiche_pantie_patch/raw/master/material/logo_256.png)  
 
 ## Special thanks
-CC0ぱんつのモデラーである[socho](https://twitter.com/socho_v)さんと[noran](https://twitter.com/noran256)さん改めて御礼申し上げます。
+CC0ぱんつのモデラーである[socho](https://twitter.com/socho_v)さんに改めて御礼申し上げます。

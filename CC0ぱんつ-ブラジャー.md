@@ -6,8 +6,8 @@
   </a>
 </p>
 
-[Creative Commons 0](https://creativecommons.jp/sciencecommons/aboutcc0/)(あらゆる権利を放棄)ライセンスが付与されたぱんつモデルおよびUVです。  
-以下からダウンロードできます。  
+[Creative Commons 0](https://creativecommons.jp/sciencecommons/aboutcc0/)(あらゆる権利を放棄)ライセンスが付与されたぱんつ&ブラジャーモデルおよびUVです。  
+メッシュは以下からダウンロードできます。  
 ### [Booth:CC0ぱんつ](https://booth.pm/ja/items/1924624)
 ### [Booth:CC0ブラジャー](https://booth.pm/ja/items/2542176)
 
@@ -16,7 +16,7 @@
 ![CC0UV](https://user-images.githubusercontent.com/9051681/99891117-c7e99000-2ca9-11eb-87f4-827b6f0ecad3.png)
 
 ## 変換モデル
-cc0という変換モデルがあり、位置調整と左右のどちらか半分を出力、4K解像度でパッチなどを容易に実現できます。  
+cc0という変換モデルがあり、パーツの位置調整と左右のどちらか半分を出力、4K解像度でパッチなどを容易に実現できます。  
 ご相談は[@tenteeeee_vrc](https://twitter.com/tenteeeee_vrc)まで！
 
 ## 利用したモデルを販売したい
